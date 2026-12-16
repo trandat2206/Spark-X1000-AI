@@ -1,0 +1,10 @@
+  CREATE_STREAM @179699 {NAME:rst_seq T:Transactions SCOPE:uvm_test_top.env.ahb_agt.sqr STREAM:1247}
+  CREATE_STREAM @179699 {NAME:rst_seq T:Transactions SCOPE:uvm_test_top.env.ahb_agt.sqr STREAM:1247}
+  CREATE_STREAM @179699 {NAME:rst_seq T:Transactions SCOPE:uvm_test_top.env.ahb_agt.sqr STREAM:1247}
+  CREATE_STREAM @179699 {NAME:rst_seq T:Transactions SCOPE:uvm_test_top.env.ahb_agt.sqr STREAM:1247}
+  CREATE_STREAM @195325 {NAME:bash_seq T:Transactions SCOPE:uvm_test_top.env.ahb_agt.sqr STREAM:1263}
+  CREATE_STREAM @0 {NAME:stress_vseq T:Transactions SCOPE:uvm_test_top.env.vseqr STREAM:1156}
+  CREATE_STREAM @0 {NAME:stress_vseq T:Transactions SCOPE:uvm_test_top.env.vseqr STREAM:1156}
+  CREATE_STREAM @0 {NAME:stress_vseq T:Transactions SCOPE:uvm_test_top.env.vseqr STREAM:1156}
+  CREATE_STREAM @0 {NAME:stress_vseq T:Transactions SCOPE:uvm_test_top.env.vseqr STREAM:1156}
+  CREATE_STREAM @0 {NAME:stress_vseq T:Transactions SCOPE:uvm_test_top.env.vseqr STREAM:1156}

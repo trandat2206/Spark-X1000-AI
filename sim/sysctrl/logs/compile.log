@@ -1,0 +1,25 @@
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 23:20:56 on Dec 14,2026
+vlog -sv -timescale=1ns/1ps "+acc" "+cover=bcesft" -mfcu "+incdir+/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src" -L /home/tuandat2206/Questa/questasim/uvm-1.2 -f sysctrl_sim.f -l logs/compile.log 
+-- Compiling module sync_2ff
+-- Compiling module reset_sync
+-- Compiling module icg_cell
+-- Compiling module sysctrl_ahb_if
+-- Compiling module sysctrl_clk_gen
+-- Compiling module sysctrl_rst_ctrl
+-- Compiling module sysctrl_clk_mon
+-- Compiling module sysctrl
+-- Compiling interface ahb_if
+-- Compiling interface sysctrl_misc_if
+-- Compiling package ahb_vip_pkg
+-- Importing package /home/tuandat2206/Questa/questasim/uvm-1.2.uvm_pkg (uvm-1.2 Built-in)
+-- Compiling package sysctrl_tb_pkg
+-- Importing package ahb_vip_pkg
+-- Compiling module sysctrl_sva
+-- Compiling module tb_sysctrl_top
+-- Importing package sysctrl_tb_pkg
+
+Top level modules:
+	tb_sysctrl_top
+End time: 23:20:57 on Dec 14,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0

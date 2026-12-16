@@ -1,0 +1,434 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/tuandat2206/DV/spark_x1000/sim/sysctrl
+T_opt
+!s11d sysctrl_tb_pkg /home/tuandat2206/DV/spark_x1000/sim/sysctrl/work 2 sysctrl_misc_if 1 /home/tuandat2206/DV/spark_x1000/sim/sysctrl/work ahb_if 1 /home/tuandat2206/DV/spark_x1000/sim/sysctrl/work 
+!s11d ahb_vip_pkg /home/tuandat2206/DV/spark_x1000/sim/sysctrl/work 1 ahb_if 1 /home/tuandat2206/DV/spark_x1000/sim/sysctrl/work 
+!s110 1797244013
+Va6<<2cXG6Z@=3V3VUaZQn3
+04 14 4 work tb_sysctrl_top fast 0
+=1-000c298cfef7-6b1fc46c-5f911-2c69
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work -L /home/tuandat2206/Questa/questasim/uvm-1.2 +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.2_1;73
+R0
+Yahb_if
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1797265256
+!i10b 1
+!s100 Cah][Gm0<SEclcV<`^[hn3
+IH6Ek[i`?341]h]XU^^lR;1
+S1
+R0
+w1797190877
+8../../verif/vip/ahb_vip/ahb_if.sv
+F../../verif/vip/ahb_vip/ahb_if.sv
+!i122 1
+Z4 L0 8 0
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z7 !s108 1797265256.000000
+!s107 ../../verif/ip_tb/sysctrl/tests/sysctrl_tests.sv|../../verif/ip_tb/sysctrl/seq/sysctrl_vseqs.sv|../../verif/ip_tb/sysctrl/env/sysctrl_env.sv|../../verif/ip_tb/sysctrl/env/sysctrl_vseqr.sv|../../verif/ip_tb/sysctrl/env/sysctrl_coverage.sv|../../verif/ip_tb/sysctrl/env/sysctrl_scoreboard.sv|../../verif/ip_tb/sysctrl/env/sysctrl_env_cfg.sv|../../verif/ip_tb/sysctrl/ral/sysctrl_reg_block.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_agent.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_monitor.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_driver.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_sequencer.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_config.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_item.sv|../../verif/vip/ahb_vip/ahb_reg_adapter.sv|../../verif/vip/ahb_vip/ahb_agent.sv|../../verif/vip/ahb_vip/ahb_monitor.sv|../../verif/vip/ahb_vip/ahb_driver.sv|../../verif/vip/ahb_vip/ahb_sequencer.sv|../../verif/vip/ahb_vip/ahb_config.sv|../../verif/vip/ahb_vip/ahb_seq_item.sv|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_deprecated_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_reg_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_callback_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_sequence_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/tlm1/uvm_tlm_imps.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_tlm_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_printer_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_object_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_phase_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_message_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_global_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_version_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/uvm_macros.svh|../../verif/ip_tb/sysctrl/tb_sysctrl_top.sv|../../verif/ip_tb/sysctrl/env/sysctrl_sva.sv|../../verif/ip_tb/sysctrl/sysctrl_tb_pkg.sv|../../verif/vip/ahb_vip/ahb_vip_pkg.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_if.sv|../../verif/vip/ahb_vip/ahb_if.sv|../../rtl/sys/sysctrl.v|../../rtl/sys/sysctrl_clk_mon.v|../../rtl/sys/sysctrl_rst_ctrl.v|../../rtl/sys/sysctrl_clk_gen.v|../../rtl/sys/sysctrl_ahb_if.v|../../rtl/common/icg_cell.v|../../rtl/common/reset_sync.v|../../rtl/common/sync_2ff.v|
+Z8 !s90 -sv|-timescale=1ns/1ps|+acc|+cover=bcesft|-mfcu|+incdir+/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src|-L|/home/tuandat2206/Questa/questasim/uvm-1.2|-f|sysctrl_sim.f|-l|logs/compile.log|
+!i113 0
+Z9 !s102 +cover=bcesft
+Z10 o-sv -timescale=1ns/1ps +acc +cover=bcesft -mfcu -L /home/tuandat2206/Questa/questasim/uvm-1.2
+Z11 !s92 -sv -timescale=1ns/1ps +acc +cover=bcesft -mfcu +incdir+/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src -L /home/tuandat2206/Questa/questasim/uvm-1.2 +incdir+../../verif/vip/ahb_vip +incdir+../../verif/ip_tb/sysctrl
+R1
+Xahb_vip_pkg
+Z12 !s115 ahb_if
+R2
+Z13 DXx42 /home/tuandat2206/Questa/questasim/uvm-1.2 7 uvm_pkg 0 22 j8Zha7ihL:X5gY?98N]Y51
+Z14 !s110 1797265257
+!i10b 1
+!s100 DFXLiRE3ojjQnb0ThllGi0
+Il:@lf>VE]8U320h5HJ0UY3
+S1
+R0
+w1797191247
+8../../verif/vip/ahb_vip/ahb_vip_pkg.sv
+F../../verif/vip/ahb_vip/ahb_vip_pkg.sv
+Z15 F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/uvm_macros.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_version_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_global_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_message_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_phase_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_object_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_printer_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_tlm_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/tlm1/uvm_tlm_imps.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_sequence_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_callback_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_reg_defines.svh
+F/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_deprecated_defines.svh
+F../../verif/vip/ahb_vip/ahb_seq_item.sv
+F../../verif/vip/ahb_vip/ahb_config.sv
+F../../verif/vip/ahb_vip/ahb_sequencer.sv
+F../../verif/vip/ahb_vip/ahb_driver.sv
+F../../verif/vip/ahb_vip/ahb_monitor.sv
+F../../verif/vip/ahb_vip/ahb_agent.sv
+F../../verif/vip/ahb_vip/ahb_reg_adapter.sv
+!i122 1
+L0 5 0
+Vl:@lf>VE]8U320h5HJ0UY3
+R6
+r1
+!s85 0
+31
+R7
+Z16 !s107 ../../verif/ip_tb/sysctrl/tests/sysctrl_tests.sv|../../verif/ip_tb/sysctrl/seq/sysctrl_vseqs.sv|../../verif/ip_tb/sysctrl/env/sysctrl_env.sv|../../verif/ip_tb/sysctrl/env/sysctrl_vseqr.sv|../../verif/ip_tb/sysctrl/env/sysctrl_coverage.sv|../../verif/ip_tb/sysctrl/env/sysctrl_scoreboard.sv|../../verif/ip_tb/sysctrl/env/sysctrl_env_cfg.sv|../../verif/ip_tb/sysctrl/ral/sysctrl_reg_block.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_agent.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_monitor.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_driver.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_sequencer.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_config.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_item.sv|../../verif/vip/ahb_vip/ahb_reg_adapter.sv|../../verif/vip/ahb_vip/ahb_agent.sv|../../verif/vip/ahb_vip/ahb_monitor.sv|../../verif/vip/ahb_vip/ahb_driver.sv|../../verif/vip/ahb_vip/ahb_sequencer.sv|../../verif/vip/ahb_vip/ahb_config.sv|../../verif/vip/ahb_vip/ahb_seq_item.sv|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_deprecated_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_reg_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_callback_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_sequence_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/tlm1/uvm_tlm_imps.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_tlm_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_printer_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_object_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_phase_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_message_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_global_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/macros/uvm_version_defines.svh|/home/tuandat2206/Questa/questasim/verilog_src/uvm-1.2/src/uvm_macros.svh|../../verif/ip_tb/sysctrl/tb_sysctrl_top.sv|../../verif/ip_tb/sysctrl/env/sysctrl_sva.sv|../../verif/ip_tb/sysctrl/sysctrl_tb_pkg.sv|../../verif/vip/ahb_vip/ahb_vip_pkg.sv|../../verif/ip_tb/sysctrl/agent/sysctrl_misc_if.sv|../../verif/vip/ahb_vip/ahb_if.sv|../../rtl/sys/sysctrl.v|../../rtl/sys/sysctrl_clk_mon.v|../../rtl/sys/sysctrl_rst_ctrl.v|../../rtl/sys/sysctrl_clk_gen.v|../../rtl/sys/sysctrl_ahb_if.v|../../rtl/common/icg_cell.v|../../rtl/common/reset_sync.v|../../rtl/common/sync_2ff.v|
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vicg_cell
+R2
+R3
+!i10b 1
+!s100 73JzaIgGzgRH^3HiZJC251
+I=^in8o=g@M<E]ZOOD3c4G1
+S1
+R0
+w1797187075
+8../../rtl/common/icg_cell.v
+F../../rtl/common/icg_cell.v
+!i122 1
+L0 10 20
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vreset_sync
+R2
+R3
+!i10b 1
+!s100 3d0Ql?UIZfI@oZKbA8zGo0
+IlBeK64Ye4@P]oRYK=^E`?2
+S1
+R0
+w1797186320
+8../../rtl/common/reset_sync.v
+F../../rtl/common/reset_sync.v
+!i122 1
+L0 8 21
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsync_2ff
+R2
+R3
+!i10b 1
+!s100 WE265<Q5SLTTo7ZK6Of9T1
+I?kUmB3VFVGA=PFd3e2b3b3
+S1
+R0
+w1797185672
+8../../rtl/common/sync_2ff.v
+F../../rtl/common/sync_2ff.v
+!i122 1
+L0 8 28
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsysctrl
+R2
+R3
+!i10b 1
+!s100 gh<0]8LMbC<65GKN?lMHz2
+ITaFKzG0Gl=`7kj[F;?hM83
+S1
+R0
+w1797187370
+8../../rtl/sys/sysctrl.v
+F../../rtl/sys/sysctrl.v
+!i122 1
+L0 10 151
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsysctrl_ahb_if
+R2
+R3
+!i10b 1
+!s100 [5b`XT6lgBMA9PfmAcBP73
+I8MSSZRTCYbSlMzemVzcMi2
+S1
+R0
+w1797242232
+8../../rtl/sys/sysctrl_ahb_if.v
+F../../rtl/sys/sysctrl_ahb_if.v
+!i122 1
+L0 9 280
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsysctrl_clk_gen
+R2
+R3
+!i10b 1
+!s100 I<Th<`al?n]X^dFCcL[JG2
+I3ceoB::TFLL2`8[YnUTbW0
+S1
+R0
+w1797242537
+8../../rtl/sys/sysctrl_clk_gen.v
+F../../rtl/sys/sysctrl_clk_gen.v
+!i122 1
+L0 9 111
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsysctrl_clk_mon
+R2
+R3
+!i10b 1
+!s100 EeIoh]K1X;?19=ZS?STk73
+IQD_l4cHHncR[ZWWQH77lW2
+S1
+R0
+w1797187342
+8../../rtl/sys/sysctrl_clk_mon.v
+F../../rtl/sys/sysctrl_clk_mon.v
+!i122 1
+L0 8 103
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+Ysysctrl_misc_if
+R2
+R3
+!i10b 1
+!s100 O6`UR?HW<NGYUGFCh@0ZJ2
+ISnK@W`5BF4DDi4`cV[L@N0
+S1
+R0
+w1797192277
+8../../verif/ip_tb/sysctrl/agent/sysctrl_misc_if.sv
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_if.sv
+!i122 1
+R4
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsysctrl_rst_ctrl
+R2
+R3
+!i10b 1
+!s100 RP7F5DnFdSQol<;GLadoc3
+II_IZTZ:6[eYOoIJVemfK20
+S1
+R0
+w1797187304
+8../../rtl/sys/sysctrl_rst_ctrl.v
+F../../rtl/sys/sysctrl_rst_ctrl.v
+!i122 1
+L0 10 176
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vsysctrl_sva
+R2
+R14
+!i10b 1
+!s100 L96<fE]:4Oj[AFL21AZI>1
+I<Y6D>1<QNPjE;6I9W45j91
+S1
+R0
+w1797243367
+8../../verif/ip_tb/sysctrl/env/sysctrl_sva.sv
+F../../verif/ip_tb/sysctrl/env/sysctrl_sva.sv
+!i122 1
+L0 8 225
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+Xsysctrl_tb_pkg
+R12
+!s115 sysctrl_misc_if
+R2
+R13
+Z17 DXx4 work 11 ahb_vip_pkg 0 22 l:@lf>VE]8U320h5HJ0UY3
+R14
+!i10b 1
+!s100 ^[4g:]BWKBXgd>Rlf?6[e2
+I4infOL0P:<8UOFhj?@GHF0
+S1
+R0
+w1797243970
+8../../verif/ip_tb/sysctrl/sysctrl_tb_pkg.sv
+F../../verif/ip_tb/sysctrl/sysctrl_tb_pkg.sv
+R15
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_item.sv
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_config.sv
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_sequencer.sv
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_driver.sv
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_monitor.sv
+F../../verif/ip_tb/sysctrl/agent/sysctrl_misc_agent.sv
+F../../verif/ip_tb/sysctrl/ral/sysctrl_reg_block.sv
+F../../verif/ip_tb/sysctrl/env/sysctrl_env_cfg.sv
+F../../verif/ip_tb/sysctrl/env/sysctrl_scoreboard.sv
+F../../verif/ip_tb/sysctrl/env/sysctrl_coverage.sv
+F../../verif/ip_tb/sysctrl/env/sysctrl_vseqr.sv
+F../../verif/ip_tb/sysctrl/env/sysctrl_env.sv
+F../../verif/ip_tb/sysctrl/seq/sysctrl_vseqs.sv
+F../../verif/ip_tb/sysctrl/tests/sysctrl_tests.sv
+!i122 1
+L0 6 0
+V4infOL0P:<8UOFhj?@GHF0
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1
+vtb_sysctrl_top
+R2
+R13
+R17
+DXx4 work 14 sysctrl_tb_pkg 0 22 4infOL0P:<8UOFhj?@GHF0
+R14
+!i10b 1
+!s100 Nl<Pnl@3RBcTWJ9e?FWBg0
+I@U1]j_fK:3gzj4AngT^m20
+S1
+R0
+w1797239393
+8../../verif/ip_tb/sysctrl/tb_sysctrl_top.sv
+F../../verif/ip_tb/sysctrl/tb_sysctrl_top.sv
+R15
+!i122 1
+L0 7 198
+R5
+R6
+r1
+!s85 0
+31
+R7
+R16
+R8
+!i113 0
+R9
+R10
+R11
+R1

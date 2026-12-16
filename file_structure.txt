@@ -1,0 +1,19 @@
+spark_x1000/
+├── doc/
+│   ├── 00_system_arch_spec.md       # Spec tổng thể (Memory Map, Clock, Reset, IRQ, DMA)
+│   ├── ip_specs/                    # Spec chi tiết + Register Map từng IP
+│   └── testplans/                   # Testplan IP-level & SoC-level (Feature -> TC -> Coverage)
+├── rtl/
+│   ├── common/                      # Các module dùng chung (sync_2ff, pulse_sync, sync_fifo, cdc_fifo)
+│   ├── bus/                         # ahb_bus_matrix, ahb_to_apb_bridge
+│   ├── mem/                         # sram_ctrl, sram_model, flash_ctrl, eflash_model
+│   ├── sys/                         # sysctrl, intc, dma_ctrl
+│   ├── periph/                      # atim, spi, gpio, btim, iwdg, uart
+│   ├── cpu/                         # riscv_ahb_wrapper (tích hợp ở pha cuối)
+│   └── top/                         # spark_x1000_top.v, spark_x1000_defines.vh
+├── verif/
+│   ├── vip/                         # AHB Master BFM, AHB/APB SVA Protocol Checkers, UVM Agents
+│   ├── ip_tb/                       # Môi trường verify riêng cho từng IP
+│   └── soc_tb/                      # Môi trường verify full SoC (BFM stage -> RISC-V C-test stage)
+├── sw/                              # Linker script, startup.S, drivers (.h/.c), C-tests cho RISC-V
+└── sim/                             # Makefile, filelist (.f), scripts mô phỏng
